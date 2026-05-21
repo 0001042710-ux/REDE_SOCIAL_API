@@ -1,0 +1,17 @@
+### Criar comentarios
+POST http://localhost:3000/comentarios/2
+Content-Type: application/json
+
+{
+  "nome": "Diego",
+  "conteudo": "Minha primeira postagem!"
+  
+}
+
+###
+GET http://localhost:3000/comentarios/2
+Accept: application/json
+
+###
+POST http://localhost:3000/likes/2
+Content-Type: application/json
